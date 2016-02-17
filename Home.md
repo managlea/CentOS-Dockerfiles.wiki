@@ -8,11 +8,11 @@ Welcome to the CentOS-Dockerfiles wiki!
 
 ### Tag image
 
-    sudo docker tag marc/test marc/test:1
+    sudo docker tag managlea/centos-php managlea/centos-php:1
 
 ### Push to dockerhub
 
-    sudo docker push marc/test
+    sudo docker push managlea/centos-php
 
 # Usage
 
