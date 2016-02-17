@@ -3,8 +3,9 @@ Welcome to the CentOS-Dockerfiles wiki!
 # Building / updating image
 
 ### Build new image
+manual - https://docs.docker.com/engine/reference/commandline/build/#tag-image-t
 
-    docker build -t managlea/centos-php:version .
+    docker build -t managlea/centos-php:1 .
 
 ### Tag image
 
