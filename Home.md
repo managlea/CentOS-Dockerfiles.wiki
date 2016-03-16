@@ -9,11 +9,11 @@ manual - https://docs.docker.com/engine/reference/commandline/build/#tag-image-t
 
 ### Tag image
 
-    sudo docker tag managlea/centos-php managlea/centos-php:1
+    docker tag managlea/centos-php managlea/centos-php:1
 
 ### Push to dockerhub
 
-    sudo docker push managlea/centos-php
+    docker push managlea/centos-php
 
 # Usage
 
