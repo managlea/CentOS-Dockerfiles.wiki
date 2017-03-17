@@ -5,11 +5,11 @@ Welcome to the CentOS-Dockerfiles wiki!
 ### Build new image
 manual - https://docs.docker.com/engine/reference/commandline/build/#tag-image-t
 
-    docker build -t managlea/centos-php:1 .
+    docker build -t managlea/centos-php:latest -t managlea/centos-php:7.x.x .
 
 ### Tag image
 
-    docker tag managlea/centos-php managlea/centos-php:1
+    docker tag managlea/centos-php managlea/centos-php:latest
 
 ### Push to dockerhub
 
